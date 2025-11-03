@@ -1,0 +1,25 @@
+# --- FRONTEND (Next.js / Node) ---
+
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+.turbo/
+.vercel/
+
+# Frontend build / dist
+build/
+dist/
+
+# Frontend environment files
+.env*
+next-env.d.ts
+*.tsbuildinfo
+
+# Frontend logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
